@@ -31,6 +31,7 @@ func TestHelloSuccess(t *testing.T) {
 ```
 
 ## Integration testing
+* https://github.com/labstack/echo/blob/master/echo_test.go#L5
 
 ```
 // go test -run Integration ./... -v -count=1
